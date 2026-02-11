@@ -1,0 +1,32 @@
+﻿<Window x:Class="Gomba.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Gomba" Height="620" Width="620">
+    <Grid Margin="10">
+        <StackPanel x:Name="MenuPanel" VerticalAlignment="Top">
+            <TextBlock Text="Válassz bábut:" FontSize="16"/>
+            <ComboBox x:Name="PieceSelector" Width="150" Margin="0,5,0,10">
+                <ComboBoxItem Content="♞ Huszár"/>
+                <ComboBoxItem Content="♝ Futó"/>
+                <ComboBoxItem Content="♜ Bástya"/>
+                <ComboBoxItem Content="♛ Vezér"/>
+                <ComboBoxItem Content="♚ Király"/>
+            </ComboBox>
+            <Button Content="Játék indítása" Width="150" Click="StartGame_Click"/>
+        </StackPanel>
+
+        <Button x:Name="NewGameButton"
+                Content="Új játék"
+                Width="100" Height="30"
+                HorizontalAlignment="Right"
+                VerticalAlignment="Top"
+                Margin="0,10,10,0"
+                Visibility="Collapsed"
+                Click="NewGameButton_Click"/>
+        <UniformGrid x:Name="Board" Rows="8" Columns="8" Visibility="Collapsed" Margin="0,60,0,0"/>
+        <TextBlock x:Name="EmojiPopup" FontSize="70" HorizontalAlignment="Center" VerticalAlignment="Center" Visibility="Collapsed"/>
+    </Grid>
+</Window>
